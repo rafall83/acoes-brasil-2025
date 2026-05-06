@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ações Brasil 2025</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Ações Brasil 2025</h1>
+        <p class="subtitulo">Cotação e performance de Petrobras, Itaú e Vale</p>
+    </header>
+
+    <section class="cards">
+        {% for acao in resumo %}
+        <div class="card">
+            <div class="card-nome">{{ acao.nome }}</div>
+            <div class="card-ticker">{{ acao.ticker }}</div>
+            <div class="card-preco">{{ acao.preco }}</div>
+            <div class="card-variacao {{ 'positivo' if acao.variacao_positiva else 'negativo' }}">
+                {{ acao.variacao }} no ano
+            </div>
+            <div class="card-detalhes">
+                <span>Max: {{ acao.maximo }}</span>
+                <span>Min: {{ acao.minimo }}</span>
+            </div>
+        </div>
+        {% endfor %}
+    </section>
+
+    <section class="graficos">
+        <div class="grafico">
+            {{ grafico_preco | safe }}
+        </div>
+        <div class="grafico">
+            {{ grafico_performance | safe }}
+        </div>
+    </section>
+
+    <footer>
+        <p>Dados: Yahoo Finance via yfinance &mdash; Atualizado a cada acesso</p>
+    </footer>
+</body>
+</html>

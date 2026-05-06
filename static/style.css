@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d1117;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(135deg, #16213e, #0f3460);
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-bottom: 1px solid #1e3a5f;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #00B4D8;
+    letter-spacing: 1px;
+}
+
+.subtitulo {
+    color: #a0aec0;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+}
+
+.cards {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 2rem 1.5rem;
+}
+
+.card {
+    background: #16213e;
+    border: 1px solid #1e3a5f;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    min-width: 200px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card-nome {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+.card-ticker {
+    font-size: 0.8rem;
+    color: #718096;
+    margin-bottom: 0.8rem;
+}
+
+.card-preco {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #00B4D8;
+    margin-bottom: 0.4rem;
+}
+
+.card-variacao {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+}
+
+.positivo { color: #2DC653; }
+.negativo { color: #E53E3E; }
+
+.card-detalhes {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #718096;
+    gap: 1rem;
+}
+
+.graficos {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 1.5rem 2rem;
+}
+
+.grafico {
+    border: 1px solid #1e3a5f;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    color: #4a5568;
+    font-size: 0.85rem;
+    border-top: 1px solid #1e3a5f;
+}
